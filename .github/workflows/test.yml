@@ -89,8 +89,8 @@ jobs:
   # job after the version had been decided.
   #
   # It has already happened once: preset 10 of
-  # conventional-changelog-conventionalcommits requires a newer writer than
-  # @semantic-release/release-notes-generator@14 depends on. Every plugin
+  # conventional-changelog-conventionalcommits required a newer writer than
+  # @semantic-release/release-notes-generator@14 depended on. Every plugin
   # loaded and a dry run reported "no release", because nothing asked the
   # preset to render. This renders.
   release-notes:

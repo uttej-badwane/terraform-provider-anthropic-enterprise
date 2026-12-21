@@ -8,9 +8,10 @@
 //
 // That is not hypothetical. conventional-changelog-conventionalcommits@10
 // requires conventional-changelog-writer@9 or newer, and
-// @semantic-release/release-notes-generator@14 pins ^8.0.0. The two cannot
-// coexist. Every plugin still *loaded*, a dry run still reported "no release",
-// and the incompatibility appeared only when the preset was asked to render.
+// @semantic-release/release-notes-generator@14 pinned ^8.0.0, so the two could
+// not coexist (#62). Every plugin still *loaded*, a dry run still reported
+// "no release", and the incompatibility appeared only when the preset was
+// asked to render.
 //
 // Loading a plugin is not the same as exercising it, so this renders.
 
