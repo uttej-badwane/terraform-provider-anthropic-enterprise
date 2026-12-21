@@ -144,6 +144,13 @@ UTC for this reason: a `deps` update merged this way is released within a day.
 The checks on `main` (Tests, CodeQL) are skipped for these merges too; they
 already passed on the pull request before it merged.
 
+The version is decided by the commit subject alone, so a `deps` change that
+lands under another title does not release. That happened with
+`golang.org/x/net` v0.65.0 (GO-2026-7051): it was pushed onto the `ci(actions)`
+pull request #104 to unblock its vulnerability scan, and shipped with no release.
+The fix is a follow-up pull request with a `fix(deps)` title, which cuts the
+patch release the change should have had.
+
 ## Forcing a release
 
 `workflow_dispatch` on the Release workflow runs the same path. Use it if the
