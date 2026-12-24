@@ -1,0 +1,2 @@
+# tunnel_id/certificate_id
+terraform import anthropic_tunnel_certificate.internal_ca tnl_01ExampleTunnel00000000000/tcrt_01ExampleCertificate000000

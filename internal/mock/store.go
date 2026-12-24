@@ -22,6 +22,15 @@ type store struct {
 	ruleWorkspaces   []*client.FederationRuleWorkspace
 	externalKeys     []*client.ExternalKey
 	webhooks         []*client.NewOrganizationWebhookEndpoint
+	telemetry        []*mockTelemetry
+	externalStorage  []*client.ExternalStorage
+	tunnels          []*mockTunnel
+	plugins          []*mockPlugin
+	marketplaces     []*client.PluginMarketplace
+	tagWorkspaces    []*client.ClaudeTagSlackWorkspace
+	tagChannels      []*client.ClaudeTagSlackChannel
+	tagBundles       []*client.ClaudeTagBundle
+	tagTargets       map[string][]*client.ClaudeTagBundleTarget
 	groups           []*client.RBACGroup
 	groupMembers     []*client.RBACGroupMember
 	roles            []*client.RBACRole
@@ -37,6 +46,7 @@ func newStore() *store {
 		wsRateLimits: map[string][]client.WorkspaceRateLimit{},
 		compliance:   client.ComplianceSettings{State: client.ComplianceState{Type: "enabled"}, Type: "compliance_settings"},
 		agentsStore:  newAgentStore(),
+		tagTargets:   map[string][]*client.ClaudeTagBundleTarget{},
 	}
 }
 
@@ -83,6 +93,8 @@ func (s *Server) seed() {
 		Name: "SCIM Synced", RoleIDs: []string{st.roles[0].ID}, Roles: []string{st.roles[0].ID}, SourceType: "scim", Type: "rbac_group"})
 	s.seedIncreaseRequests()
 	s.seedAgents()
+	s.seedClaudeTag()
+	s.seedMarketplaces()
 }
 
 // --- exported test helpers ------------------------------------------------

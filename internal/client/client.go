@@ -488,7 +488,7 @@ type FilePart struct {
 }
 
 // postMultipart sends form fields and files as multipart/form-data.
-func (c *Client) postMultipart(ctx context.Context, class CredentialClass, path string, fields map[string]string, files []FilePart, out any, opts ...reqOption) error {
+func (c *Client) postMultipart(ctx context.Context, class CredentialClass, path string, fields map[string]string, files []FilePart, out any) error {
 	var buf bytes.Buffer
 	mw := multipart.NewWriter(&buf)
 	for k, v := range fields {
@@ -508,9 +508,9 @@ func (c *Client) postMultipart(ctx context.Context, class CredentialClass, path 
 	if err := mw.Close(); err != nil {
 		return err
 	}
-	// Every multipart endpoint creates a skill or a skill version.
+	// Every multipart endpoint creates something: a skill, a plugin, or a version of one.
 	ctx = context.WithValue(ctx, ctxKeyCreate{}, true)
-	return c.do(ctx, class, http.MethodPost, path, nil, rawBody{contentType: mw.FormDataContentType(), data: buf.Bytes()}, out, opts...)
+	return c.do(ctx, class, http.MethodPost, path, nil, rawBody{contentType: mw.FormDataContentType(), data: buf.Bytes()}, out)
 }
 
 func firstNonEmpty(vals ...string) string {

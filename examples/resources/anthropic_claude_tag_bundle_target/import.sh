@@ -1,0 +1,2 @@
+# bundle_id/target_id
+terraform import anthropic_claude_tag_bundle_target.support capp_01ExampleBundle00000000000/btgt_01ExampleTarget00000000000

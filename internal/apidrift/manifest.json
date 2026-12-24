@@ -219,6 +219,54 @@
     {
       "page": "beta/organization/webhooks/create",
       "type": "NewOrganizationWebhookEndpoint"
+    },
+    {
+      "page": "organization/telemetry_destinations/retrieve",
+      "type": "TelemetryDestination"
+    },
+    {
+      "page": "beta/organization/external_storage/retrieve",
+      "type": "ExternalStorage"
+    },
+    {
+      "page": "beta/tunnels/retrieve",
+      "type": "Tunnel"
+    },
+    {
+      "page": "beta/tunnels/certificates/retrieve",
+      "type": "TunnelCertificate"
+    },
+    {
+      "page": "beta/tunnels/reveal_token",
+      "type": "TunnelToken"
+    },
+    {
+      "page": "organization/plugins/retrieve",
+      "type": "Plugin"
+    },
+    {
+      "page": "organization/plugins/installation_settings/list",
+      "type": "PluginInstallationSetting"
+    },
+    {
+      "page": "organization/plugin_marketplaces/retrieve",
+      "type": "PluginMarketplace"
+    },
+    {
+      "page": "beta/organization/claude_tag/slack_workspaces/retrieve",
+      "type": "ClaudeTagSlackWorkspace"
+    },
+    {
+      "page": "beta/organization/claude_tag/slack_channels/retrieve",
+      "type": "ClaudeTagSlackChannel"
+    },
+    {
+      "page": "beta/organization/claude_tag/bundles/retrieve",
+      "type": "ClaudeTagBundle"
+    },
+    {
+      "page": "beta/organization/claude_tag/bundles/targets/retrieve",
+      "type": "ClaudeTagBundleTarget"
     }
   ],
   "ignore": [
