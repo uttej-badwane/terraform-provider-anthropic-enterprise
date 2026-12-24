@@ -105,6 +105,7 @@ their two parents, joined with `/`.
 | `anthropic_invite` | `invite_…` |
 | `anthropic_user` | `user_…` |
 | `anthropic_external_key` | `ekey_…` |
+| `anthropic_organization_webhook` | webhook endpoint id |
 | `anthropic_service_account` | `svac_…` |
 | `anthropic_workspace_service_account` | `wrkspc_…/svac_…` |
 | `anthropic_federation_issuer` | `fdis_…` |

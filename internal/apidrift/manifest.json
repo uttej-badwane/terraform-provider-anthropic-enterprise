@@ -211,6 +211,14 @@
     {
       "page": "models/retrieve",
       "type": "Model"
+    },
+    {
+      "page": "beta/organization/webhooks/retrieve",
+      "type": "OrganizationWebhookEndpoint"
+    },
+    {
+      "page": "beta/organization/webhooks/create",
+      "type": "NewOrganizationWebhookEndpoint"
     }
   ],
   "ignore": [
