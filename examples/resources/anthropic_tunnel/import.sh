@@ -1,0 +1,1 @@
+terraform import anthropic_tunnel.internal tnl_01ExampleTunnel00000000000

@@ -1,0 +1,1 @@
+terraform import anthropic_plugin.release_notes plugin_01ExamplePlugin00000000000

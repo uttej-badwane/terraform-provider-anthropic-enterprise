@@ -106,6 +106,10 @@ their two parents, joined with `/`.
 | `anthropic_user` | `user_…` |
 | `anthropic_external_key` | `ekey_…` |
 | `anthropic_organization_webhook` | webhook endpoint id |
+| `anthropic_telemetry_destination` | destination id |
+| `anthropic_external_storage` | `estrg_…` |
+| `anthropic_tunnel` | `tnl_…` |
+| `anthropic_tunnel_certificate` | `tnl_…/tcrt_…` |
 | `anthropic_service_account` | `svac_…` |
 | `anthropic_workspace_service_account` | `wrkspc_…/svac_…` |
 | `anthropic_federation_issuer` | `fdis_…` |
@@ -114,6 +118,12 @@ their two parents, joined with `/`.
 | `anthropic_rbac_group` | `rbac_group_…` |
 | `anthropic_rbac_group_member` | `rbac_group_…/user_…` |
 | `anthropic_spend_limit` | `spl_…` |
+| `anthropic_plugin` | `plugin_…` |
+| `anthropic_plugin_installation_setting` | `plugin_…/organization` or `plugin_…/rbac_group_…` |
+| `anthropic_plugin_marketplace_settings` | `marketplace_…` |
+| `anthropic_claude_tag_slack_workspace` | Slack workspace id (`T…`) |
+| `anthropic_claude_tag_slack_channel` | `slch_…` |
+| `anthropic_claude_tag_bundle_target` | `capp_…/btgt_…` |
 | `anthropic_compliance_settings` | `compliance_settings` |
 | `anthropic_agent` | `agent_…` |
 | `anthropic_environment` | `env_…` |

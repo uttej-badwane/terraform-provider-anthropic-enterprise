@@ -1,0 +1,1 @@
+terraform import anthropic_claude_tag_slack_channel.support slch_01ExampleChannel0000000000

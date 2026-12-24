@@ -1,0 +1,1 @@
+terraform import anthropic_external_storage.archive estrg_01ExampleStorage000000000

@@ -34,6 +34,13 @@ subcategory_for() {
       echo "Console Organization" ;;
     model | models | count_tokens)
       echo "Models" ;;
+    telemetry_destination | telemetry_destinations | external_storage | external_storages)
+      echo "Telemetry and Storage" ;;
+    tunnel | tunnels | tunnel_certificate | tunnel_certificates | tunnel_token)
+      echo "MCP Tunnels" ;;
+    plugin | plugins | plugin_installation_setting | plugin_marketplace_settings | plugin_marketplaces | \
+    claude_tag_*)
+      echo "Claude Enterprise" ;;
     *)
       return 1 ;;
   esac
