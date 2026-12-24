@@ -34,7 +34,7 @@ type cursorPage[T any] struct {
 	LastID  *string `json:"last_id"`
 }
 
-func listCursor[T any](ctx context.Context, c *Client, class CredentialClass, path string, q url.Values) ([]T, error) {
+func listCursor[T any](ctx context.Context, c *Client, class CredentialClass, path string, q url.Values, opts ...reqOption) ([]T, error) {
 	q = cloneValues(q)
 	q.Set("limit", strconv.Itoa(listPageSize))
 	var all []T
@@ -44,7 +44,7 @@ func listCursor[T any](ctx context.Context, c *Client, class CredentialClass, pa
 			return nil, err
 		}
 		var page cursorPage[T]
-		if err := c.get(ctx, class, path, q, &page); err != nil {
+		if err := c.get(ctx, class, path, q, &page, opts...); err != nil {
 			return nil, err
 		}
 		all = append(all, page.Data...)

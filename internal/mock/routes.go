@@ -8,6 +8,7 @@ func (s *Server) routes() {
 	s.agentRoutes()
 	s.modelRoutes()
 	s.deploymentRunRoutes()
+	s.webhookRoutes()
 	s.handle("POST /v1/oauth/token", s.exchangeFederationToken)
 	s.handle("GET "+base+"/me", s.getOrganization)
 	s.handle("GET "+base+"/compliance_settings", s.getCompliance)

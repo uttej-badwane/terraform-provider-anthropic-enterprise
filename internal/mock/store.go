@@ -21,6 +21,7 @@ type store struct {
 	rules            []*client.FederationRule
 	ruleWorkspaces   []*client.FederationRuleWorkspace
 	externalKeys     []*client.ExternalKey
+	webhooks         []*client.NewOrganizationWebhookEndpoint
 	groups           []*client.RBACGroup
 	groupMembers     []*client.RBACGroupMember
 	roles            []*client.RBACRole

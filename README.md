@@ -78,6 +78,7 @@ Set only what you use. No resource stores secret material in Terraform state.
 | `anthropic_federation_rule` | oauth | archive |
 | `anthropic_federation_rule_workspace` | oauth | delete |
 | `anthropic_external_key` | admin | delete |
+| `anthropic_organization_webhook` | admin | delete; signing secret is never stored, regenerate it through the API |
 | `anthropic_rbac_group` | enterprise | delete |
 | `anthropic_rbac_group_member` | enterprise | delete |
 | `anthropic_spend_limit` | enterprise | delete |
@@ -91,9 +92,9 @@ Set only what you use. No resource stores secret material in Terraform state.
 | `anthropic_memory` | api_key | delete; updates carry the last-read content hash, so an agent write is never overwritten unseen |
 | `anthropic_skill` | api_key | delete; local content hash drives new versions |
 
-Data sources (74):
+Data sources (76):
 
-* Console: `anthropic_organization`, `anthropic_user`, `anthropic_users`, `anthropic_invite`, `anthropic_invites`, `anthropic_workspace`, `anthropic_workspaces`, `anthropic_workspace_member`, `anthropic_workspace_members`, `anthropic_api_key`, `anthropic_api_keys`, `anthropic_rate_limits`, `anthropic_workspace_rate_limits`, `anthropic_external_key`, `anthropic_external_keys`, `anthropic_compliance_settings`
+* Console: `anthropic_organization`, `anthropic_user`, `anthropic_users`, `anthropic_invite`, `anthropic_invites`, `anthropic_workspace`, `anthropic_workspaces`, `anthropic_workspace_member`, `anthropic_workspace_members`, `anthropic_api_key`, `anthropic_api_keys`, `anthropic_rate_limits`, `anthropic_workspace_rate_limits`, `anthropic_external_key`, `anthropic_external_keys`, `anthropic_organization_webhook`, `anthropic_organization_webhooks`, `anthropic_compliance_settings`
 * OAuth: `anthropic_service_account`, `anthropic_service_accounts`, `anthropic_workspace_service_accounts`, `anthropic_federation_issuer`, `anthropic_federation_issuers`, `anthropic_federation_rule`, `anthropic_federation_rules`, `anthropic_federation_rule_workspaces`
 * Claude Enterprise: `anthropic_rbac_group`, `anthropic_rbac_groups`, `anthropic_rbac_group_members`, `anthropic_rbac_role`, `anthropic_rbac_roles`, `anthropic_spend_limit`, `anthropic_spend_limits`, `anthropic_spend_limit_increase_request`, `anthropic_spend_limit_increase_requests`
 * Reports (point-in-time, re-read every plan): `anthropic_usage_report`, `anthropic_cost_report`, `anthropic_claude_code_usage_report`

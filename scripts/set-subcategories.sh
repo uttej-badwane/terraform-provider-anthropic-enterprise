@@ -29,7 +29,8 @@ subcategory_for() {
     workspace | workspaces | workspace_member | workspace_members | workspace_rate_limits | \
     external_key | external_keys)
       echo "Workspaces" ;;
-    organization | user | users | invite | invites | api_key | api_keys | rate_limits)
+    organization | user | users | invite | invites | api_key | api_keys | rate_limits | \
+    organization_webhook | organization_webhooks)
       echo "Console Organization" ;;
     model | models | count_tokens)
       echo "Models" ;;
