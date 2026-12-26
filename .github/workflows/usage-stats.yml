@@ -1,0 +1,83 @@
+# Saves a daily snapshot of the provider's public usage numbers, so there is
+# a history to read. The registry keeps only running totals, and GitHub keeps
+# repository traffic for 14 days, so without this a change in who downloads
+# which version can only be seen while it is happening.
+#
+# What it records, and what it cannot: see scripts/usage-snapshot.sh. None of
+# it names a user; ADOPTERS.md is for that.
+#
+# Snapshots go to the usage-stats branch, one file per day, through the
+# contents API. main is never written to, and no git credential is left on
+# the runner.
+name: Usage stats
+
+on:
+  schedule:
+    # Daily, after the registry's own counts have rolled over.
+    - cron: '41 6 * * *'
+  workflow_dispatch:
+
+# The default token can only read. The one job below asks for what it needs.
+permissions:
+  contents: read
+
+concurrency:
+  group: usage-stats
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    name: Save a usage snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      # Writing the day's file to the usage-stats branch.
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: usage-stats
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Take the snapshot
+        run: scripts/usage-snapshot.sh > "$RUNNER_TEMP/snapshot.json"
+
+      # The branch holds data only, so it starts with no history of its own.
+      - name: Create the data branch on first run
+        run: |
+          if gh api "repos/${GITHUB_REPOSITORY}/branches/${BRANCH}" >/dev/null 2>&1; then
+            exit 0
+          fi
+          readme=$'# Usage snapshots\n\nOne JSON file per day, written by .github/workflows/usage-stats.yml on main.\nSee scripts/usage-snapshot.sh there for what each field means.\n'
+          tree="$(jq -n --arg c "$readme" '{tree: [{path: "README.md", mode: "100644", type: "blob", content: $c}]}' \
+            | gh api "repos/${GITHUB_REPOSITORY}/git/trees" --input - --jq .sha)"
+          commit="$(gh api "repos/${GITHUB_REPOSITORY}/git/commits" \
+            -f message='Start the usage snapshot branch' -f "tree=${tree}" --jq .sha)"
+          gh api "repos/${GITHUB_REPOSITORY}/git/refs" \
+            -f "ref=refs/heads/${BRANCH}" -f "sha=${commit}" >/dev/null
+
+      - name: Save it
+        run: |
+          day="$(date -u +%F)"
+          path="snapshots/${day:0:4}/${day:5}.json"
+          args=(-X PUT "repos/${GITHUB_REPOSITORY}/contents/${path}"
+            -f "message=Usage snapshot ${day}" -f "branch=${BRANCH}"
+            -f "content=$(base64 -w0 "$RUNNER_TEMP/snapshot.json")")
+          # A second run on the same day replaces that day's file, which the
+          # contents API allows only when given the current file's sha. On a
+          # 404, gh prints the error body and skips --jq, so the output is used
+          # only when the lookup succeeds.
+          if sha="$(gh api "repos/${GITHUB_REPOSITORY}/contents/${path}?ref=${BRANCH}" --jq .sha 2>/dev/null)"; then
+            args+=(-f "sha=${sha}")
+          fi
+          gh api "${args[@]}" >/dev/null
+
+      - name: Summary
+        run: |
+          jq -r '"Registry downloads: \(.registry.week) this week, \(.registry.month) this month, \(.registry.total) in total.",
+                 "",
+                 "| Version | Downloads |", "|---|---|",
+                 (.registry.versions[0:5][] | "| \(.version) | \(.downloads) |")' \
+            "$RUNNER_TEMP/snapshot.json" >>"$GITHUB_STEP_SUMMARY"

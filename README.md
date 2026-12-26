@@ -126,6 +126,12 @@ The Managed Agents control plane (agents, environments, vaults, credentials, sch
 * Skills are uploaded from a local directory. A SHA-256 over the files decides when a new version is created; the API exposes no content hash, so remote edits are not detected.
 * Agents and deployments cannot be deleted through the API; destroy archives them. Environments, vaults, credentials, memory stores and skills delete for real unless `delete_on_destroy = false`.
 
+## Who uses this
+
+The registry shows download counts but not who is behind them. If your
+organization uses this provider, please add it to [ADOPTERS.md](./ADOPTERS.md).
+It takes one pull request.
+
 ## Contributing
 
 [![good first issues](https://img.shields.io/github/issues/uttej-badwane/terraform-provider-anthropic-enterprise/good%20first%20issue?label=good%20first%20issues&color=7057ff)](https://github.com/uttej-badwane/terraform-provider-anthropic-enterprise/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
