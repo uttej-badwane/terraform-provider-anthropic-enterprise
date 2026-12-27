@@ -1,5 +1,5 @@
 {
-  "taken_at": "2026-12-27T00:32:05Z",
+  "taken_at": "2026-12-27T13:57:54Z",
   "registry": {
     "month": 5142,
     "total": 8700,
@@ -8,7 +8,7 @@
     "versions": [
       {
         "version": "0.13.0",
-        "downloads": 4,
+        "downloads": 5,
         "published_at": "2026-12-24T03:59:47Z"
       },
       {
@@ -28,7 +28,7 @@
       },
       {
         "version": "0.11.1",
-        "downloads": 8215,
+        "downloads": 8218,
         "published_at": "2026-10-03T08:29:00Z"
       },
       {
@@ -189,9 +189,9 @@
         "freebsd_arm": 31,
         "freebsd_arm64": 26,
         "linux_386": 32,
-        "linux_amd64": 5685,
+        "linux_amd64": 5686,
         "linux_arm": 31,
-        "linux_arm64": 108,
+        "linux_arm64": 110,
         "linux_s390x": 22,
         "windows_386": 26,
         "windows_amd64": 27,
