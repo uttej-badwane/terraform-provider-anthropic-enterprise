@@ -52,7 +52,7 @@ jobs:
       - name: Unit tests
         run: go test -count=1 ./...
       - name: Run linters
-        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           # Pinned like everything else: `latest` made lint results depend on
           # the day the job ran. Bump together with `make tools`.
