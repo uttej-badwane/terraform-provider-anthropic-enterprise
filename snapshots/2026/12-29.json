@@ -1,0 +1,493 @@
+{
+  "taken_at": "2026-12-29T15:26:53Z",
+  "registry": {
+    "month": 5142,
+    "total": 8700,
+    "week": 807,
+    "year": 8700,
+    "versions": [
+      {
+        "version": "0.13.0",
+        "downloads": 10,
+        "published_at": "2026-12-24T03:59:47Z"
+      },
+      {
+        "version": "0.12.0",
+        "downloads": 7,
+        "published_at": "2026-12-24T03:13:39Z"
+      },
+      {
+        "version": "0.11.3",
+        "downloads": 10,
+        "published_at": "2026-12-21T23:54:46Z"
+      },
+      {
+        "version": "0.11.2",
+        "downloads": 73,
+        "published_at": "2026-10-22T06:47:47Z"
+      },
+      {
+        "version": "0.11.1",
+        "downloads": 8266,
+        "published_at": "2026-10-03T08:29:00Z"
+      },
+      {
+        "version": "0.11.0",
+        "downloads": 28,
+        "published_at": "2026-10-03T06:46:20Z"
+      },
+      {
+        "version": "0.10.1",
+        "downloads": 94,
+        "published_at": "2026-09-27T02:56:00Z"
+      },
+      {
+        "version": "0.10.0",
+        "downloads": 30,
+        "published_at": "2026-09-23T15:46:58Z"
+      },
+      {
+        "version": "0.9.0",
+        "downloads": 26,
+        "published_at": "2026-09-23T15:38:56Z"
+      },
+      {
+        "version": "0.8.0",
+        "downloads": 28,
+        "published_at": "2026-09-23T03:57:29Z"
+      },
+      {
+        "version": "0.7.0",
+        "downloads": 24,
+        "published_at": "2026-09-23T03:50:41Z"
+      },
+      {
+        "version": "0.6.0",
+        "downloads": 24,
+        "published_at": "2026-09-23T01:49:52Z"
+      },
+      {
+        "version": "0.5.2",
+        "downloads": 24,
+        "published_at": "2026-09-20T18:45:45Z"
+      },
+      {
+        "version": "0.5.1",
+        "downloads": 31,
+        "published_at": "2026-09-18T15:21:20Z"
+      },
+      {
+        "version": "0.5.0",
+        "downloads": 26,
+        "published_at": "2026-09-18T14:28:31Z"
+      },
+      {
+        "version": "0.4.1",
+        "downloads": 26,
+        "published_at": "2026-09-17T16:23:26Z"
+      },
+      {
+        "version": "0.3.0",
+        "downloads": 26,
+        "published_at": "2026-09-16T16:35:57Z"
+      },
+      {
+        "version": "0.2.0",
+        "downloads": 26,
+        "published_at": "2026-09-16T15:54:11Z"
+      },
+      {
+        "version": "0.1.0",
+        "downloads": 32,
+        "published_at": "2026-09-16T07:04:02Z"
+      }
+    ]
+  },
+  "github_releases": [
+    {
+      "platforms": {
+        "darwin_amd64": 7,
+        "darwin_arm64": 9,
+        "freebsd_386": 9,
+        "freebsd_amd64": 7,
+        "freebsd_arm": 7,
+        "freebsd_arm64": 8,
+        "linux_386": 8,
+        "linux_amd64": 14,
+        "linux_arm": 8,
+        "linux_arm64": 8,
+        "linux_s390x": 3,
+        "windows_386": 7,
+        "windows_amd64": 9,
+        "windows_arm64": 8
+      },
+      "tag": "v0.13.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 7,
+        "darwin_arm64": 8,
+        "freebsd_386": 9,
+        "freebsd_amd64": 8,
+        "freebsd_arm": 7,
+        "freebsd_arm64": 7,
+        "linux_386": 7,
+        "linux_amd64": 14,
+        "linux_arm": 6,
+        "linux_arm64": 8,
+        "linux_s390x": 3,
+        "windows_386": 8,
+        "windows_amd64": 9,
+        "windows_arm64": 8
+      },
+      "tag": "v0.12.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 11,
+        "darwin_arm64": 12,
+        "freebsd_386": 10,
+        "freebsd_amd64": 9,
+        "freebsd_arm": 8,
+        "freebsd_arm64": 9,
+        "linux_386": 9,
+        "linux_amd64": 16,
+        "linux_arm": 8,
+        "linux_arm64": 7,
+        "linux_s390x": 4,
+        "windows_386": 9,
+        "windows_amd64": 9,
+        "windows_arm64": 9
+      },
+      "tag": "v0.11.3"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 22,
+        "darwin_arm64": 25,
+        "freebsd_386": 22,
+        "freebsd_amd64": 20,
+        "freebsd_arm": 21,
+        "freebsd_arm64": 22,
+        "linux_386": 22,
+        "linux_amd64": 44,
+        "linux_arm": 23,
+        "linux_arm64": 22,
+        "linux_s390x": 16,
+        "windows_386": 22,
+        "windows_amd64": 21,
+        "windows_arm64": 21
+      },
+      "tag": "v0.11.2"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 29,
+        "darwin_arm64": 35,
+        "freebsd_386": 29,
+        "freebsd_amd64": 30,
+        "freebsd_arm": 32,
+        "freebsd_arm64": 27,
+        "linux_386": 33,
+        "linux_amd64": 5708,
+        "linux_arm": 32,
+        "linux_arm64": 126,
+        "linux_s390x": 23,
+        "windows_386": 27,
+        "windows_amd64": 28,
+        "windows_arm64": 28
+      },
+      "tag": "v0.11.1"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 26,
+        "darwin_arm64": 32,
+        "freebsd_386": 30,
+        "freebsd_amd64": 31,
+        "freebsd_arm": 28,
+        "freebsd_arm64": 28,
+        "linux_386": 27,
+        "linux_amd64": 41,
+        "linux_arm": 33,
+        "linux_arm64": 29,
+        "linux_s390x": 21,
+        "windows_386": 26,
+        "windows_amd64": 30,
+        "windows_arm64": 31
+      },
+      "tag": "v0.11.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 26,
+        "darwin_arm64": 38,
+        "freebsd_386": 28,
+        "freebsd_amd64": 27,
+        "freebsd_arm": 24,
+        "freebsd_arm64": 26,
+        "linux_386": 33,
+        "linux_amd64": 52,
+        "linux_arm": 29,
+        "linux_arm64": 24,
+        "linux_s390x": 27,
+        "windows_386": 28,
+        "windows_amd64": 28,
+        "windows_arm64": 27
+      },
+      "tag": "v0.10.1"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 25,
+        "darwin_arm64": 30,
+        "freebsd_386": 30,
+        "freebsd_amd64": 29,
+        "freebsd_arm": 26,
+        "freebsd_arm64": 26,
+        "linux_386": 28,
+        "linux_amd64": 34,
+        "linux_arm": 31,
+        "linux_arm64": 27,
+        "linux_s390x": 25,
+        "windows_386": 28,
+        "windows_amd64": 29,
+        "windows_arm64": 24
+      },
+      "tag": "v0.10.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 14,
+        "darwin_arm64": 15,
+        "freebsd_386": 10,
+        "freebsd_amd64": 13,
+        "freebsd_arm": 14,
+        "freebsd_arm64": 18,
+        "linux_386": 16,
+        "linux_amd64": 21,
+        "linux_arm": 14,
+        "linux_arm64": 14,
+        "linux_s390x": 11,
+        "windows_386": 13,
+        "windows_amd64": 14,
+        "windows_arm64": 16
+      },
+      "tag": "v0.9.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 7,
+        "darwin_arm64": 9,
+        "freebsd_386": 8,
+        "freebsd_amd64": 6,
+        "freebsd_arm": 7,
+        "freebsd_arm64": 6,
+        "linux_386": 6,
+        "linux_amd64": 11,
+        "linux_arm": 8,
+        "linux_arm64": 6,
+        "linux_s390x": 3,
+        "windows_386": 7,
+        "windows_amd64": 7,
+        "windows_arm64": 7
+      },
+      "tag": "v0.8.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 7,
+        "darwin_arm64": 12,
+        "freebsd_386": 8,
+        "freebsd_amd64": 7,
+        "freebsd_arm": 7,
+        "freebsd_arm64": 7,
+        "linux_386": 7,
+        "linux_amd64": 12,
+        "linux_arm": 9,
+        "linux_arm64": 5,
+        "linux_s390x": 2,
+        "windows_386": 6,
+        "windows_amd64": 7,
+        "windows_arm64": 6
+      },
+      "tag": "v0.7.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 6,
+        "darwin_arm64": 8,
+        "freebsd_386": 5,
+        "freebsd_amd64": 5,
+        "freebsd_arm": 5,
+        "freebsd_arm64": 5,
+        "linux_386": 5,
+        "linux_amd64": 9,
+        "linux_arm": 7,
+        "linux_arm64": 4,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 6,
+        "windows_arm64": 5
+      },
+      "tag": "v0.6.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 5,
+        "darwin_arm64": 8,
+        "freebsd_386": 5,
+        "freebsd_amd64": 5,
+        "freebsd_arm": 6,
+        "freebsd_arm64": 6,
+        "linux_386": 5,
+        "linux_amd64": 11,
+        "linux_arm": 8,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 7,
+        "windows_arm64": 6
+      },
+      "tag": "v0.5.2"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 6,
+        "darwin_arm64": 9,
+        "freebsd_386": 6,
+        "freebsd_amd64": 6,
+        "freebsd_arm": 5,
+        "freebsd_arm64": 5,
+        "linux_386": 6,
+        "linux_amd64": 11,
+        "linux_arm": 7,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 6,
+        "windows_amd64": 7,
+        "windows_arm64": 6
+      },
+      "tag": "v0.5.1"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 6,
+        "darwin_arm64": 8,
+        "freebsd_386": 6,
+        "freebsd_amd64": 6,
+        "freebsd_arm": 5,
+        "freebsd_arm64": 6,
+        "linux_386": 5,
+        "linux_amd64": 13,
+        "linux_arm": 9,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 6,
+        "windows_arm64": 5
+      },
+      "tag": "v0.5.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 6,
+        "darwin_arm64": 9,
+        "freebsd_386": 6,
+        "freebsd_amd64": 6,
+        "freebsd_arm": 5,
+        "freebsd_arm64": 6,
+        "linux_386": 6,
+        "linux_amd64": 11,
+        "linux_arm": 7,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 7,
+        "windows_arm64": 6
+      },
+      "tag": "v0.4.1"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 10,
+        "darwin_arm64": 12,
+        "freebsd_386": 11,
+        "freebsd_amd64": 10,
+        "freebsd_arm": 11,
+        "freebsd_arm64": 11,
+        "linux_386": 10,
+        "linux_amd64": 16,
+        "linux_arm": 11,
+        "linux_arm64": 11,
+        "linux_s390x": 6,
+        "windows_386": 10,
+        "windows_amd64": 11,
+        "windows_arm64": 11
+      },
+      "tag": "v0.4.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 7,
+        "darwin_arm64": 10,
+        "freebsd_386": 7,
+        "freebsd_amd64": 6,
+        "freebsd_arm": 6,
+        "freebsd_arm64": 7,
+        "linux_386": 6,
+        "linux_amd64": 11,
+        "linux_arm": 7,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 6,
+        "windows_amd64": 7,
+        "windows_arm64": 6
+      },
+      "tag": "v0.3.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 8,
+        "darwin_arm64": 10,
+        "freebsd_386": 7,
+        "freebsd_amd64": 8,
+        "freebsd_arm": 7,
+        "freebsd_arm64": 8,
+        "linux_386": 5,
+        "linux_amd64": 11,
+        "linux_arm": 7,
+        "linux_arm64": 6,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 6,
+        "windows_arm64": 5
+      },
+      "tag": "v0.2.0"
+    },
+    {
+      "platforms": {
+        "darwin_amd64": 8,
+        "darwin_arm64": 14,
+        "freebsd_386": 8,
+        "freebsd_amd64": 8,
+        "freebsd_arm": 8,
+        "freebsd_arm64": 8,
+        "linux_386": 5,
+        "linux_amd64": 12,
+        "linux_arm": 7,
+        "linux_arm64": 8,
+        "linux_s390x": 1,
+        "windows_386": 5,
+        "windows_amd64": 6,
+        "windows_arm64": 6
+      },
+      "tag": "v0.1.0"
+    }
+  ],
+  "repository": {
+    "forks": 0,
+    "stars": 0,
+    "watchers": 0
+  }
+}
